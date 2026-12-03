@@ -101,4 +101,3 @@
 
 - 📈 Economic Trend Analysis – Python, SQL, Pandas
 - 📊 Union Budget Analysis – MySQL, Tableau
-- 🤖 AutoSci – AI-Driven Clean Energy Materials Discovery (Final Year Project)
